@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<endpoints xmlns="http://java.sun.com/xml/ns/jax-ws/ri/runtime" version="2.0">
+
+    <endpoint
+            implementation="dev.black.soap.webservice.service.impl.BookWebServiceImpl"
+            name="BookWebService"
+            url-pattern="/bookWebService" />
+
+    <endpoint
+            implementation="dev.black.soap.webservice.service.impl.UserWebServiceImpl"
+            name="UserWebService"
+            url-pattern="/userWebService" />
+
+    <endpoint
+            implementation="dev.black.soap.webservice.service.impl.LoanWebServiceImpl"
+            name="LoanWebService"
+            url-pattern="/loanWebService" />
+</endpoints>

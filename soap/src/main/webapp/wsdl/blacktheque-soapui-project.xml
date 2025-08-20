@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+   <S:Body>
+      <ns2:getUserByIdResponse xmlns:ns2="http://service.webservice.soap.black.dev/">
+         <return>
+            <email>support@black.dev</email>
+            <firstName>Support</firstName>
+            <id>11</id>
+            <lastName>Black DEV TEAM</lastName>
+         </return>
+      </ns2:getUserByIdResponse>
+   </S:Body>
+</S:Envelope>

@@ -1,0 +1,61 @@
+# Java/Maven
+*/target/
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.swp
+*.swo
+
+# Docker
+**/docker-data/
+
+# Maven wrapper
+mvnw
+mvnw.cmd
+
+# Build/test
+/build/
+/test-classes/
+/generate/
+/generated-sources/
+/generated-test-sources/
+
+# Database
+*.h2.db
+*.mv.db
+*.sqlite
+
+# Logs
+logs/
+
+# Coverage
+coverage/
+*.exec
+
+# Other
+*.tmp
+*.bak
